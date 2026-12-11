@@ -17,7 +17,7 @@ jobs:
       - name: Sync competitors
         env:
           TRACKER: IG
-          DAYS_BACK: "180"
+          DAYS_BACK: "365"
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
